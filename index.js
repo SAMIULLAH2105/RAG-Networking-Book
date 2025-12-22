@@ -1,3 +1,4 @@
+// This is a Console based Node.js application to demonstrate Document Indexing using Langchain, Google Gemini Embeddings and Pinecone Vector Database
 import * as dotenv from "dotenv";
 dotenv.config();
 import { PDFLoader } from "@langchain/community/document_loaders/fs/pdf";
